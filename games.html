@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game info - Rated Video Game Library</title>
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- skip link for keyboard users -->
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <div class="container">
+        <!-- header and navbar (the same on every page) -->
+        <header>
+            <p class="logo">GAME COLLECTION</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="collection.html">Collection</a></li>
+                    <li><a href="games.html" class="active">Game info</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="main">
+            <h1>Game info</h1>
+            <p>Here you can see all the games in the collection and the games the player borrowed from friends. The information comes from a JSON file and is shown with JavaScript. The status of a borrowed game is worked out from its dates and today's date.</p>
+
+            <!-- the cards are made by js/script.js -->
+            <h2>My games</h2>
+            <div class="cards" id="gameList">
+                <p>Loading games...</p>
+            </div>
+
+            <h2>Borrowed games</h2>
+            <div class="cards" id="borrowedList">
+                <p>Loading games...</p>
+            </div>
+        </main>
+
+        <!-- footer (the same on every page) -->
+        <footer>
+            <p>&copy; 2026 SEP1 Group 7 - VIA University College</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
