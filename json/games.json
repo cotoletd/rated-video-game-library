@@ -1,0 +1,108 @@
+{
+    "games": [
+        {
+            "title": "Minecraft",
+            "platform": "PC",
+            "genre": "Sandbox",
+            "status": "Playing",
+            "rating": 9,
+            "note": "A game I really enjoy playing with friends."
+        },
+        {
+            "title": "Terraria",
+            "platform": "PC",
+            "genre": "Sandbox",
+            "status": "Completed",
+            "rating": 10,
+            "note": "I beat all the bosses. One of my favourite games."
+        },
+        {
+            "title": "Resident Evil Village",
+            "platform": "PC",
+            "genre": "Horror",
+            "status": "Not started",
+            "rating": null,
+            "note": "Bought it on sale. I will play it in the holidays."
+        },
+        {
+            "title": "Grand Theft Auto VI",
+            "platform": "PS5",
+            "genre": "Action-adventure",
+            "status": "Completed",
+            "rating": 7,
+            "note": "Great city, but some missions were boring."
+        },
+        {
+            "title": "God of War Ragnarok",
+            "platform": "PS5",
+            "genre": "Action-adventure",
+            "status": "Stopped",
+            "rating": 9,
+            "note": "Very good story. I stopped because of the exams."
+        },
+        {
+            "title": "The Last of Us Part I",
+            "platform": "PS5",
+            "genre": "Action-adventure",
+            "status": "Not started",
+            "rating": null,
+            "note": "A friend says I have to play it."
+        },
+        {
+            "title": "Mario Kart 8 Deluxe",
+            "platform": "Nintendo Switch",
+            "genre": "Racing",
+            "status": "Stopped",
+            "rating": 9,
+            "note": "Fun at parties, but I do not play it alone."
+        },
+        {
+            "title": "Super Smash Bros. Ultimate",
+            "platform": "Nintendo Switch",
+            "genre": "Fighting",
+            "status": "Playing",
+            "rating": 9,
+            "note": "I play it with my friends every weekend."
+        },
+        {
+            "title": "The Legend of Zelda: Breath of the Wild",
+            "platform": "Nintendo Switch",
+            "genre": "Action-adventure",
+            "status": "Completed",
+            "rating": 10,
+            "note": "A huge world with a lot to explore."
+        }
+    ],
+    "borrowedGames": [
+        {
+            "title": "The Legend of Zelda: Tears of the Kingdom",
+            "platform": "Nintendo Switch",
+            "genre": "RPG",
+            "borrowedFrom": "Daniel",
+            "borrowedDate": "27/01/2026",
+            "endDate": "03/03/2026",
+            "returnedDate": null,
+            "note": "Daniel wants it back, but I am not finished yet."
+        },
+        {
+            "title": "Amanda the Adventurer 3",
+            "platform": "PC",
+            "genre": "Horror",
+            "borrowedFrom": "Maria",
+            "borrowedDate": "08/10/2026",
+            "endDate": "12/10/2026",
+            "returnedDate": "10/10/2026",
+            "note": "Short, but very scary. I finished it in two days."
+        },
+        {
+            "title": "Elden Ring",
+            "platform": "PS4",
+            "genre": "RPG",
+            "borrowedFrom": "Alex",
+            "borrowedDate": "07/12/2026",
+            "endDate": "20/12/2026",
+            "returnedDate": null,
+            "note": "A very hard game. I want to finish it before I give it back."
+        }
+    ]
+}
