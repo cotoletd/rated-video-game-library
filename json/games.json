@@ -25,6 +25,14 @@
             "note": "Bought it on sale. I will play it in the holidays."
         },
         {
+            "title": "Amanda the Adventurer 3",
+            "platform": "PC",
+            "genre": "Horror",
+            "status": "Borrowed",
+            "rating": 8,
+            "note": "Borrowed from Maria. Short, but very scary."
+        },
+        {
             "title": "Grand Theft Auto VI",
             "platform": "PS5",
             "genre": "Action-adventure",
@@ -49,6 +57,14 @@
             "note": "A friend says I have to play it."
         },
         {
+            "title": "Elden Ring",
+            "platform": "PS5",
+            "genre": "RPG",
+            "status": "Borrowed",
+            "rating": null,
+            "note": "Borrowed from Alex. A very hard game. I want to finish it before I give it back."
+        },
+        {
             "title": "Mario Kart 8 Deluxe",
             "platform": "Nintendo Switch",
             "genre": "Racing",
@@ -71,38 +87,14 @@
             "status": "Completed",
             "rating": 10,
             "note": "A huge world with a lot to explore."
-        }
-    ],
-    "borrowedGames": [
+        },
         {
             "title": "The Legend of Zelda: Tears of the Kingdom",
             "platform": "Nintendo Switch",
             "genre": "RPG",
-            "borrowedFrom": "Daniel",
-            "borrowedDate": "27/01/2026",
-            "endDate": "03/03/2026",
-            "returnedDate": null,
-            "note": "Daniel wants it back, but I am not finished yet."
-        },
-        {
-            "title": "Amanda the Adventurer 3",
-            "platform": "PC",
-            "genre": "Horror",
-            "borrowedFrom": "Maria",
-            "borrowedDate": "08/10/2026",
-            "endDate": "12/10/2026",
-            "returnedDate": "10/10/2026",
-            "note": "Short, but very scary. I finished it in two days."
-        },
-        {
-            "title": "Elden Ring",
-            "platform": "PS4",
-            "genre": "RPG",
-            "borrowedFrom": "Alex",
-            "borrowedDate": "07/12/2026",
-            "endDate": "20/12/2026",
-            "returnedDate": null,
-            "note": "A very hard game. I want to finish it before I give it back."
+            "status": "Borrowed",
+            "rating": 9,
+            "note": "Borrowed from Daniel. He wants it back, but I am not finished yet."
         }
     ]
 }

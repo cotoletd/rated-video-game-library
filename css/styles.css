@@ -142,8 +142,8 @@ footer {
         grid-template-columns: 1fr 1fr 1fr;
     }
 
-    /* 4 cards on the home page: 2 in each row */
-    .features {
+    /* boxes with 4 cards (Home and Collection): 2 in each row */
+    .two-columns {
         grid-template-columns: 1fr 1fr;
     }
 
