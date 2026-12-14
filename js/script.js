@@ -13,23 +13,32 @@ fetch("json/games.json")
         let html = "";
 
         // make one card for every game
-        // (a borrowed game is in the same list, it has the status "Borrowed")
+        // (a borrowed game is in the same list, it has "borrowed": true)
         for (let i = 0; i < data.games.length; i++) {
             let game = data.games[i];
 
-            // a game with no rating has null in the json
-            let rating = game.rating + "/10";
-            if (game.rating == null) {
+            // a game with no rating has score 0 in the json
+            let rating = game.score + "/10";
+            if (game.score == 0) {
                 rating = "Not rated";
+            }
+
+            // a borrowed game gets "(borrowed)" after its status
+            let status = game.status;
+            if (game.borrowed) {
+                status += " (borrowed)";
             }
 
             html += "<div class='card'>";
             html += "<h3>" + game.title + "</h3>";
             html += "<p><b>Platform:</b> " + game.platform + "</p>";
             html += "<p><b>Genre:</b> " + game.genre + "</p>";
-            html += "<p><b>Status:</b> " + game.status + "</p>";
+            html += "<p><b>Status:</b> " + status + "</p>";
             html += "<p><b>Rating:</b> " + rating + "</p>";
-            html += "<p><b>Note:</b> " + game.note + "</p>";
+            // an empty note ("") counts as false, so it is not shown
+            if (game.note) {
+                html += "<p><b>Note:</b> " + game.note + "</p>";
+            }
             html += "</div>";
         }
 

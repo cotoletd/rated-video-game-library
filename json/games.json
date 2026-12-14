@@ -1,100 +1,77 @@
 {
-    "games": [
-        {
-            "title": "Minecraft",
-            "platform": "PC",
-            "genre": "Sandbox",
-            "status": "Playing",
-            "rating": 9,
-            "note": "A game I really enjoy playing with friends."
-        },
-        {
-            "title": "Terraria",
-            "platform": "PC",
-            "genre": "Sandbox",
-            "status": "Completed",
-            "rating": 10,
-            "note": "I beat all the bosses. One of my favourite games."
-        },
-        {
-            "title": "Resident Evil Village",
-            "platform": "PC",
-            "genre": "Horror",
-            "status": "Not started",
-            "rating": null,
-            "note": "Bought it on sale. I will play it in the holidays."
-        },
-        {
-            "title": "Amanda the Adventurer 3",
-            "platform": "PC",
-            "genre": "Horror",
-            "status": "Borrowed",
-            "rating": 8,
-            "note": "Borrowed from Maria. Short, but very scary."
-        },
-        {
-            "title": "Grand Theft Auto VI",
-            "platform": "PS5",
-            "genre": "Action-adventure",
-            "status": "Completed",
-            "rating": 7,
-            "note": "Great city, but some missions were boring."
-        },
-        {
-            "title": "God of War Ragnarok",
-            "platform": "PS5",
-            "genre": "Action-adventure",
-            "status": "Stopped",
-            "rating": 9,
-            "note": "Very good story. I stopped because of the exams."
-        },
-        {
-            "title": "The Last of Us Part I",
-            "platform": "PS5",
-            "genre": "Action-adventure",
-            "status": "Not started",
-            "rating": null,
-            "note": "A friend says I have to play it."
-        },
-        {
-            "title": "Elden Ring",
-            "platform": "PS5",
-            "genre": "RPG",
-            "status": "Borrowed",
-            "rating": null,
-            "note": "Borrowed from Alex. A very hard game. I want to finish it before I give it back."
-        },
-        {
-            "title": "Mario Kart 8 Deluxe",
-            "platform": "Nintendo Switch",
-            "genre": "Racing",
-            "status": "Stopped",
-            "rating": 9,
-            "note": "Fun at parties, but I do not play it alone."
-        },
-        {
-            "title": "Super Smash Bros. Ultimate",
-            "platform": "Nintendo Switch",
-            "genre": "Fighting",
-            "status": "Playing",
-            "rating": 9,
-            "note": "I play it with my friends every weekend."
-        },
-        {
-            "title": "The Legend of Zelda: Breath of the Wild",
-            "platform": "Nintendo Switch",
-            "genre": "Action-adventure",
-            "status": "Completed",
-            "rating": 10,
-            "note": "A huge world with a lot to explore."
-        },
-        {
-            "title": "The Legend of Zelda: Tears of the Kingdom",
-            "platform": "Nintendo Switch",
-            "genre": "RPG",
-            "status": "Borrowed",
-            "rating": 9,
-            "note": "Borrowed from Daniel. He wants it back, but I am not finished yet."
-        }
-    ]
+  "owner": "Krzysztof",
+  "games": [
+    {
+      "status": "completed",
+      "genre": "Adventure",
+      "platform": "Nintendo Switch",
+      "score": 10,
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "note": "Best open world",
+      "borrowed": false
+    },
+    {
+      "status": "playing",
+      "genre": "Role-playing",
+      "platform": "PC",
+      "score": 9,
+      "title": "The Witcher 3: Wild Hunt",
+      "note": "Doing side quests",
+      "borrowed": false
+    },
+    {
+      "status": "not started",
+      "genre": "Action",
+      "platform": "PlayStation 5",
+      "score": 0,
+      "title": "God of War Ragnarok",
+      "note": "Borrowed from Anna",
+      "borrowed": true
+    },
+    {
+      "status": "completed",
+      "genre": "Platformer",
+      "platform": "Nintendo Switch",
+      "score": 8,
+      "title": "Super Mario Odyssey",
+      "note": "",
+      "borrowed": false
+    },
+    {
+      "status": "stopped",
+      "genre": "Shooter",
+      "platform": "Xbox Series X|S",
+      "score": 6,
+      "title": "Halo Infinite",
+      "note": "Stopped after the first area",
+      "borrowed": true
+    },
+    {
+      "status": "playing",
+      "genre": "Sports",
+      "platform": "PlayStation 4",
+      "score": 7,
+      "title": "FIFA 23",
+      "note": "Playing with friends",
+      "borrowed": true
+    },
+    {
+      "status": "completed",
+      "genre": "Horror",
+      "platform": "PC",
+      "score": 9,
+      "title": "Resident Evil 4",
+      "note": "Remake",
+      "borrowed": false
+    },
+    {
+      "status": "not started",
+      "genre": "Strategy",
+      "platform": "PC",
+      "score": 0,
+      "title": "Civilization VI",
+      "note": "",
+      "borrowed": false
+    }
+  ]
 }
